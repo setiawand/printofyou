@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #ede6d6;
+  --paper-2: #e4dbc6;
+  --paper-3: #f6f2e7;
+  --ink: #2b2620;
+  --ink-soft: #6b6255;
+  --line: #c9bfa6;
+  --stamp: #b23a2e;
+  --stamp-dim: #e9c9c2;
+  --carbon: #31485a;
+  --carbon-dim: #d6dee2;
+  --ok: #4b6b4f;
+  --ok-dim: #d7e0d3;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-paper-3: var(--paper-3);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-stamp: var(--stamp);
+  --color-stamp-dim: var(--stamp-dim);
+  --color-carbon: var(--carbon);
+  --color-carbon-dim: var(--carbon-dim);
+  --color-ok: var(--ok);
+  --color-ok-dim: var(--ok-dim);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-data: var(--font-data);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+@keyframes stamp-press {
+  0% {
+    transform: scale(2.4) rotate(-14deg);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(0.92) rotate(-9deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(-9deg);
+    opacity: 1;
+  }
+}
+
+.animate-stamp-press {
+  animation: stamp-press 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
